@@ -14,13 +14,13 @@ Using a **Star Schema data model**, **Power Query ETL**, **DAX measures**, and *
 ## 📊 Dashboard Preview
 
 ### Baseline Performance (0% Price, 0% Cost, 0% Volume)
-![Baseline Dashboard](01_baseline_dashboard.png)
+![![Baseline Dashboard](https://raw.githubusercontent.com/UdariHirukirani8/CBH-Scenario-Planner-PowerBI/main/images/01_baseline_dashboard.png)
 
 ### Price Increase Scenario (Price +10%)
-![Price Increase Scenario](02_price_increase_scenario.png)
+![Price Increase Scenario](https://raw.githubusercontent.com/UdariHirukirani8/CBH-Scenario-Planner-PowerBI/main/images/02_price_increase_scenario.png)
 
 ### Combined Increase Scenario (Price, Cost & Volume Increased)
-![Combined Increase Scenario](03_combined_increase_scenario.png)
+![Combined Increase Scenario](https://raw.githubusercontent.com/UdariHirukirani8/CBH-Scenario-Planner-PowerBI/main/images/03_combined_increase_scenario.png)
 
 ---
 
@@ -36,7 +36,7 @@ Using a **Star Schema data model**, **Power Query ETL**, **DAX measures**, and *
 ## 🗄️ Data Model & DAX Implementation
 The data model follows a **Star Schema** architecture connecting a central `Sales` fact table (3,200 transactions) with `Products` (16 items) and `Outlets` (8 locations) dimension tables, alongside three disconnected What-If parameter tables.
 
-![Data Model](04_data_model.png)
+![Data Model](https://raw.githubusercontent.com/UdariHirukirani8/CBH-Scenario-Planner-PowerBI/main/images/04_data_model.png)
 
 ### Key DAX Formulas Used
 ```dax
